@@ -66,6 +66,22 @@ The language and its tools are different kinds of things. A compiler
 translates the language; the language spec says nothing about
 diagnostic codes or IDE settings.
 
+## How the documentation is organized
+
+The specification develops through levels of elaboration (1–6):
+
+- levels 1–2 — the language as a contract: what is guaranteed to the
+  programmer and why it was decided that way;
+- levels 3–4 — implementation and verification: code generation,
+  diagnostics, tests;
+- levels 5–6 — practice and governance: idioms, the decision registry.
+
+A level denotes the depth of elaboration of a section, not a "version" of
+the language. Language parts are numbered in Roman numerals (Part I,
+Part II…), and the document's lifecycle status (draft, final, standard) is
+a separate axis. The full description is in
+[docs/meta/spec-levels.md](docs/meta/spec-levels.md) (for contributors).
+
 ## License
 
 The code is licensed under the MIT license (see LICENSE). The specification
