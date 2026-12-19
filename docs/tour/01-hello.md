@@ -329,7 +329,7 @@ project's modules. A circular import is a compile error.
 ## What next
 
 - [Spec: principles](https://github.com/uservladai/sierp/blob/main/spec/00-principles.md) — the paradigm, limitations, the contract.
-- [Spec: types](sierp/spec/01-types.md) — primitives, formats, the Tensor.
+- [Spec: types]([sierp/spec/01-types.md](https://github.com/uservladai/sierp/blob/main/spec/01-types.md) — primitives, formats, the Tensor.
 - [Spec: syntax](sierp/spec/02-syntax.md) — every construct of the language.
 - [Spec: memory](sierp/spec/03-memory.md) — allocation, arenas, FFI.
 - [Spec: errors](sierp/spec/04-errors.md) — the boundary between R and UB.
