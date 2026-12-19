@@ -328,7 +328,7 @@ project's modules. A circular import is a compile error.
 
 ## What next
 
-- [Spec: principles](sierp/spec/00-principles.md) — the paradigm, limitations, the contract.
+- [Spec: principles](https://github.com/uservladai/sierp/spec/00-principles.md) — the paradigm, limitations, the contract.
 - [Spec: types](sierp/spec/01-types.md) — primitives, formats, the Tensor.
 - [Spec: syntax](sierp/spec/02-syntax.md) — every construct of the language.
 - [Spec: memory](sierp/spec/03-memory.md) — allocation, arenas, FFI.
